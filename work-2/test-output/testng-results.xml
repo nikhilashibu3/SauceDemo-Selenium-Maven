@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-16T10:59:27 IST" name="Suite" finished-at="2025-12-16T10:59:54 IST" duration-ms="27620">
+    <groups>
+    </groups>
+    <test started-at="2025-12-16T10:59:27 IST" name="Test" finished-at="2025-12-16T10:59:54 IST" duration-ms="27620">
+      <class name="Testpkg.MainTest">
+        <test-method is-config="true" signature="befremethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:40 IST" name="befremethod" finished-at="2025-12-16T10:59:40 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.MainTest.productsortTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befremethod -->
+        <test-method signature="productsortTest()[pri:1, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:40 IST" name="productsortTest" finished-at="2025-12-16T10:59:42 IST" duration-ms="2546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productsortTest -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:42 IST" name="broswerclose" finished-at="2025-12-16T10:59:42 IST" duration-ms="12" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=productsortTest status=SUCCESS method=MainTest.productsortTest()[pri:1, instance:Testpkg.MainTest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="befremethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:42 IST" name="befremethod" finished-at="2025-12-16T10:59:42 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.MainTest.dropdownElementsCount()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befremethod -->
+        <test-method signature="dropdownElementsCount()[pri:2, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:42 IST" name="dropdownElementsCount" finished-at="2025-12-16T10:59:43 IST" duration-ms="777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdownElementsCount -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:43 IST" name="broswerclose" finished-at="2025-12-16T10:59:43 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=dropdownElementsCount status=SUCCESS method=MainTest.dropdownElementsCount()[pri:2, instance:Testpkg.MainTest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="befremethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:43 IST" name="befremethod" finished-at="2025-12-16T10:59:43 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.MainTest.addToCartTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befremethod -->
+        <test-method signature="addToCartTest()[pri:3, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:43 IST" name="addToCartTest" finished-at="2025-12-16T10:59:48 IST" duration-ms="4988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartTest -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:48 IST" name="broswerclose" finished-at="2025-12-16T10:59:48 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addToCartTest status=SUCCESS method=MainTest.addToCartTest()[pri:3, instance:Testpkg.MainTest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="befremethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:48 IST" name="befremethod" finished-at="2025-12-16T10:59:48 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.MainTest.proccedCheckoutTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befremethod -->
+        <test-method signature="proccedCheckoutTest()[pri:4, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:48 IST" name="proccedCheckoutTest" finished-at="2025-12-16T10:59:50 IST" duration-ms="2330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- proccedCheckoutTest -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:50 IST" name="broswerclose" finished-at="2025-12-16T10:59:50 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=proccedCheckoutTest status=SUCCESS method=MainTest.proccedCheckoutTest()[pri:4, instance:Testpkg.MainTest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="befremethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:50 IST" name="befremethod" finished-at="2025-12-16T10:59:50 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.MainTest.deleteCartItems()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befremethod -->
+        <test-method signature="deleteCartItems()[pri:5, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:50 IST" name="deleteCartItems" finished-at="2025-12-16T10:59:53 IST" duration-ms="2919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteCartItems -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.MainTest@3857f613]" started-at="2025-12-16T10:59:53 IST" name="broswerclose" finished-at="2025-12-16T10:59:53 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=deleteCartItems status=SUCCESS method=MainTest.deleteCartItems()[pri:5, instance:Testpkg.MainTest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+      </class> <!-- Testpkg.MainTest -->
+      <class name="Testpkg.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testpkg.LoginTest@62ddbd7e]" started-at="2025-12-16T10:59:27 IST" name="setup" finished-at="2025-12-16T10:59:34 IST" duration-ms="7132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="befremethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.LoginTest@62ddbd7e]" started-at="2025-12-16T10:59:34 IST" name="befremethod" finished-at="2025-12-16T10:59:34 IST" duration-ms="226" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.LoginTest.login() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befremethod -->
+        <test-method signature="login()[pri:0, instance:Testpkg.LoginTest@62ddbd7e]" started-at="2025-12-16T10:59:34 IST" name="login" finished-at="2025-12-16T10:59:40 IST" duration-ms="5527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.LoginTest@62ddbd7e]" started-at="2025-12-16T10:59:40 IST" name="broswerclose" finished-at="2025-12-16T10:59:40 IST" duration-ms="12" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=login status=SUCCESS method=LoginTest.login()[pri:0, instance:Testpkg.LoginTest@62ddbd7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Testpkg.LoginTest@62ddbd7e]" started-at="2025-12-16T10:59:53 IST" name="teardown" finished-at="2025-12-16T10:59:54 IST" duration-ms="945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Testpkg.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

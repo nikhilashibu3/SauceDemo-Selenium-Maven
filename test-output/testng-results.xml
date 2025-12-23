@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="11" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-10T12:47:49 IST" name="Suite" finished-at="2025-12-10T12:47:59 IST" duration-ms="9456">
+    <groups>
+    </groups>
+    <test started-at="2025-12-10T12:47:49 IST" name="Test" finished-at="2025-12-10T12:47:59 IST" duration-ms="9456">
+      <class name="Testpkg.HomepgTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:54 IST" name="beforeMethod" finished-at="2025-12-10T12:47:54 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.HomepgTest.titleVerification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="titleVerification()[pri:1, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:54 IST" name="titleVerification" finished-at="2025-12-10T12:47:54 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerification -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:54 IST" name="broswerclose" finished-at="2025-12-10T12:47:54 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleVerification status=SUCCESS method=HomepgTest.titleVerification()[pri:1, instance:Testpkg.HomepgTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:54 IST" name="beforeMethod" finished-at="2025-12-10T12:47:54 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.HomepgTest.textVerification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="textVerification()[pri:2, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:54 IST" name="textVerification" finished-at="2025-12-10T12:47:55 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textVerification -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=textVerification status=SUCCESS method=HomepgTest.textVerification()[pri:2, instance:Testpkg.HomepgTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.HomepgTest.productSort()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="productSort()[pri:3, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="productSort" finished-at="2025-12-10T12:47:55 IST" duration-ms="147" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Price (low to hig)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Price (low to hig)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:397)
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+at Pagepkg.HomePage.dropdownSelect(HomePage.java:49)
+at Testpkg.HomepgTest.productSort(HomepgTest.java:31)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productSort -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="188" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=productSort status=FAILURE method=HomepgTest.productSort()[pri:3, instance:Testpkg.HomepgTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.HomepgTest.addProductsToCart() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="addProductsToCart()[pri:4, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="addProductsToCart" finished-at="2025-12-10T12:47:55 IST" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductsToCart -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addProductsToCart status=SUCCESS method=HomepgTest.addProductsToCart()[pri:4, instance:Testpkg.HomepgTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.HomepgTest.cartIconClick()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="cartIconClick()[pri:5, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="cartIconClick" finished-at="2025-12-10T12:47:55 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartIconClick -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.HomepgTest@26794848]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartIconClick status=SUCCESS method=HomepgTest.cartIconClick()[pri:5, instance:Testpkg.HomepgTest@26794848] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+      </class> <!-- Testpkg.HomepgTest -->
+      <class name="Testpkg.CartPgTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.CartPgTest@302552ec]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.CartPgTest.textVerifiation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="textVerifiation()[pri:1, instance:Testpkg.CartPgTest@302552ec]" started-at="2025-12-10T12:47:55 IST" name="textVerifiation" finished-at="2025-12-10T12:47:55 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textVerifiation -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.CartPgTest@302552ec]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=textVerifiation status=SUCCESS method=CartPgTest.textVerifiation()[pri:1, instance:Testpkg.CartPgTest@302552ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.CartPgTest@302552ec]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.CartPgTest.checkoutClick() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="checkoutClick()[pri:2, instance:Testpkg.CartPgTest@302552ec]" started-at="2025-12-10T12:47:55 IST" name="checkoutClick" finished-at="2025-12-10T12:47:55 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutClick -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.CartPgTest@302552ec]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutClick status=SUCCESS method=CartPgTest.checkoutClick()[pri:2, instance:Testpkg.CartPgTest@302552ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+      </class> <!-- Testpkg.CartPgTest -->
+      <class name="Testpkg.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Testpkg.LoginTest@3bf7ca37]" started-at="2025-12-10T12:47:49 IST" name="setup" finished-at="2025-12-10T12:47:52 IST" duration-ms="2666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.LoginTest@3bf7ca37]" started-at="2025-12-10T12:47:52 IST" name="beforeMethod" finished-at="2025-12-10T12:47:52 IST" duration-ms="90" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.LoginTest.logintest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="logintest()[pri:0, instance:Testpkg.LoginTest@3bf7ca37]" started-at="2025-12-10T12:47:52 IST" name="logintest" finished-at="2025-12-10T12:47:54 IST" duration-ms="2294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.LoginTest@3bf7ca37]" started-at="2025-12-10T12:47:54 IST" name="broswerclose" finished-at="2025-12-10T12:47:54 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logintest status=SUCCESS method=LoginTest.logintest()[pri:0, instance:Testpkg.LoginTest@3bf7ca37] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Testpkg.LoginTest@3bf7ca37]" started-at="2025-12-10T12:47:58 IST" name="teardown" finished-at="2025-12-10T12:47:59 IST" duration-ms="343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Testpkg.LoginTest -->
+      <class name="Testpkg.CheckoutpgTest">
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.CheckoutpgTest.textVerfication()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="textVerfication()[pri:1, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:55 IST" name="textVerfication" finished-at="2025-12-10T12:47:55 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textVerfication -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:55 IST" name="broswerclose" finished-at="2025-12-10T12:47:55 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=textVerfication status=SUCCESS method=CheckoutpgTest.textVerfication()[pri:1, instance:Testpkg.CheckoutpgTest@3d285d7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:55 IST" name="beforeMethod" finished-at="2025-12-10T12:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.CheckoutpgTest.fillDetails()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="fillDetails()[pri:2, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:55 IST" name="fillDetails" finished-at="2025-12-10T12:47:56 IST" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillDetails -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:56 IST" name="broswerclose" finished-at="2025-12-10T12:47:56 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillDetails status=SUCCESS method=CheckoutpgTest.fillDetails()[pri:2, instance:Testpkg.CheckoutpgTest@3d285d7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method signature="VerifyandFinish()[pri:3, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:56 IST" name="VerifyandFinish" finished-at="2025-12-10T12:47:58 IST" duration-ms="2149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyandFinish -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:56 IST" name="beforeMethod" finished-at="2025-12-10T12:47:56 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.CheckoutpgTest.VerifyandFinish() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:58 IST" name="broswerclose" finished-at="2025-12-10T12:47:58 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=VerifyandFinish status=SUCCESS method=CheckoutpgTest.VerifyandFinish()[pri:3, instance:Testpkg.CheckoutpgTest@3d285d7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:58 IST" name="beforeMethod" finished-at="2025-12-10T12:47:58 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Testpkg.CheckoutpgTest.logout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="logout()[pri:4, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:58 IST" name="logout" finished-at="2025-12-10T12:47:58 IST" duration-ms="681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="broswerclose(org.testng.ITestResult)[pri:0, instance:Testpkg.CheckoutpgTest@3d285d7e]" started-at="2025-12-10T12:47:58 IST" name="broswerclose" finished-at="2025-12-10T12:47:58 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logout status=SUCCESS method=CheckoutpgTest.logout()[pri:4, instance:Testpkg.CheckoutpgTest@3d285d7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- broswerclose -->
+      </class> <!-- Testpkg.CheckoutpgTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
